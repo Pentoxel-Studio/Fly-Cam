@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3 uid="uid://cn6k6tgd2hl25"]
+
+[ext_resource type="Environment" uid="uid://ct736b2r4lx7e" path="res://Default_Enviroment.tres" id="1_3vi8l"]
+[ext_resource type="Script" uid="uid://bkknjq4q2gbci" path="res://camera_3d.gd" id="1_rpg24"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_3vi8l"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ohhpf"]
+
+[node name="Base" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("1_3vi8l")
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="."]
+transform = Transform3D(50, 0, 0, 0, 0.1, 0, 0, 0, 50, 0, -0.344392, 0)
+mesh = SubResource("BoxMesh_3vi8l")
+material = SubResource("StandardMaterial3D_ohhpf")
+
+[node name="FlyCam" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.06325, 0)
+script = ExtResource("1_rpg24")
+metadata/_custom_type_script = "uid://bkknjq4q2gbci"

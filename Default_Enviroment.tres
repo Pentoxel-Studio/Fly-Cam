@@ -1,0 +1,17 @@
+[gd_resource type="Environment" load_steps=4 format=3 uid="uid://ct736b2r4lx7e"]
+
+[ext_resource type="Texture2D" uid="uid://xllwi1i6t553" path="res://kloofendal_43d_clear_puresky_1k.hdr" id="1_eh5qw"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_r3fl7"]
+panorama = ExtResource("1_eh5qw")
+energy_multiplier = 0.5
+
+[sub_resource type="Sky" id="Sky_jka67"]
+sky_material = SubResource("PanoramaSkyMaterial_r3fl7")
+
+[resource]
+background_mode = 2
+background_color = Color(0.16932, 0.712767, 0.761408, 1)
+sky = SubResource("Sky_jka67")
+ambient_light_color = Color(0.566529, 0.599665, 0.588984, 1)
+reflected_light_source = 2
